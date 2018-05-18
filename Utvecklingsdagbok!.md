@@ -1,5 +1,12 @@
 # Utvecklingsdagbok
-## 05/04-2018
+## 18/05-2018
+### Vad har du gjort idag?
+Jag arbetade på min header och la in lite bilder som jag ska använda.
+### Vad var svårt/vad har du lärt dig?
+Det var svårt att få sakerna i headern där jag ville att de skulle vara.
+### Vad ska du göra nästa gång?
+Fortsätta att göra första sidan och de andra sidorna för mobil.
+## 04/05-2018
 ### Vad har du gjort idag?
 Idag la jag in mina skisser i misc mappen och började göra min header.
 ### Vad var svårt/vad har du lärt dig?
