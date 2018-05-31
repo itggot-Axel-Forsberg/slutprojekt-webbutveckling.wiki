@@ -1,10 +1,10 @@
 # Utvecklingsdagbok
 ## 26/05-2018
-###Vad har du gjort idag?
+### Vad har du gjort idag?
 Gjorde klart min header som ska finnas på alla mobilsidor och lade till en footer. Dessutom la jag till knappar och länkar som tog mig från min huvudsida och butikssida. Jag gjorde klart min butikssida förutom mitt spritesheet som ska finnas på sidan. Jag la in bakgrundsbilder på min butikssida och på min header och footer. 
-###Vad var svårt/vad har du lärt dig?
+### Vad var svårt/vad har du lärt dig?
 Det var svårt att få en suddig bild som var i bakgrunden som på baksidan. Dessutom var det svårt att få in mina bilder från spritesheetet där jag ville ha dem på butikssidan.
-###Vad ska du göra nästa gång? 
+### Vad ska du göra nästa gång? 
 Nästa gång ska jag lägga in så bilderna i spritesheetet kommer på rätt ställen. Dessutom ska jag använda lagermasker i photoshop så att jag får in en bild i en annan bild. Dessutom ska jag göra klart min huvudsida och göra en till sida där man kan köpa det blocket man vill ha. 
 ## 18/05-2018
 ### Vad har du gjort idag?
