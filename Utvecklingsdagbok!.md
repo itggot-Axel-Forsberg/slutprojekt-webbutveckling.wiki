@@ -3,7 +3,7 @@
 ### Vad har du gjort idag?
 Gjorde klar butikssidan och nästan klar med köpsidan, la in nya bilder som jag ändrat i photoshop och fixade spritesheet i butikssidan. Gjorde enskilda köpsidor för varje block.
 ### Vad var svårt / vad har du lärt dig?
-Jag har lärt mig hur m,an lägger in ett spritesheet och få sprites där man vill ha dem.
+Jag har lärt mig hur man lägger in ett spritesheet och få sprites där man vill ha dem.
 ### Vad ska du göra nästa gång?
 Nästa gång ska jag göra en bild i photoshop som ska läggas in på köpsidan och dessutom ska jag göra klart hemsidan och köpsidan.
 
