@@ -1,4 +1,12 @@
 # Utvecklingsdagbok
+## 10/06-2018
+### Vad har du gjort idag?
+Gjorde klar butikssidan och nästan klar med köpsidan, la in nya bilder som jag ändrat i photoshop och fixade spritesheet i butikssidan. Gjorde enskilda köpsidor för varje block.
+### Vad var svårt / vad har du lärt dig?
+Jag har lärt mig hur m,an lägger in ett spritesheet och få sprites där man vill ha dem.
+### Vad ska du göra nästa gång?
+Nästa gång ska jag göra en bild i photoshop som ska läggas in på köpsidan och dessutom ska jag göra klart hemsidan och köpsidan.
+
 ## 26/05-2018
 ### Vad har du gjort idag?
 Gjorde klart min header som ska finnas på alla mobilsidor och lade till en footer. Dessutom la jag till knappar och länkar som tog mig från min huvudsida och butikssida. Jag gjorde klart min butikssida förutom mitt spritesheet som ska finnas på sidan. Jag la in bakgrundsbilder på min butikssida och på min header och footer. 
